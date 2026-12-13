@@ -1,0 +1,577 @@
+quarter,dest,degree,strength,betweenness,community
+2019Q1,Bajra Sandhi Monument,15,65,0.051,1
+2019Q1,Crystal Bay Nusa Penida,15,80,0.042,0
+2019Q1,Nusa Dua Beach,18,82,0.163,1
+2019Q1,Penida Island,10,27,0.015,0
+2019Q1,Mt Batur,12,29,0.011,2
+2019Q1,Sanur,13,56,0.018,1
+2019Q1,Blue Lagoon Beach,13,39,0.02,0
+2019Q1,Jimbaran Beach,13,42,0.04,1
+2019Q1,Balangan Beach,8,16,0.003,1
+2019Q1,Bukit Campuhan,11,19,0.014,1
+2019Q1,Seminyak Beach,12,26,0.029,1
+2019Q1,Kuta Beach,13,39,0.075,2
+2019Q1,Besakih Great Temple,10,25,0.043,2
+2019Q1,Git Git Waterfall,7,7,0.003,1
+2019Q1,Ubud Art Market,4,4,0.0,1
+2019Q1,Padang Padang Beach,7,12,0.002,1
+2019Q1,Tanah Lot,9,13,0.028,2
+2019Q1,Kapten I Wayan Dipta Stadium,2,2,0.0,2
+2019Q1,Uluwatu Temple,2,2,0.0,2
+2019Q1,Sacred Monkey Forest Sanctuary,6,7,0.004,2
+2019Q2,Crystal Bay Nusa Penida,19,106,0.08,1
+2019Q2,Tanah Lot,8,19,0.006,3
+2019Q2,Bajra Sandhi Monument,14,65,0.065,0
+2019Q2,Besakih Great Temple,17,80,0.086,0
+2019Q2,Penida Island,11,32,0.008,1
+2019Q2,Kuta Beach,11,23,0.021,3
+2019Q2,Uluwatu Temple,8,12,0.005,3
+2019Q2,Taman Ayun Temple,10,65,0.007,0
+2019Q2,Balangan Beach,12,22,0.013,2
+2019Q2,Sanur,15,47,0.035,2
+2019Q2,Seminyak Beach,13,37,0.018,2
+2019Q2,Padang Padang Beach,11,34,0.007,2
+2019Q2,Blue Lagoon Beach,13,39,0.02,1
+2019Q2,Git Git Waterfall,8,15,0.008,1
+2019Q2,Sacred Monkey Forest Sanctuary,10,15,0.015,3
+2019Q2,Mt Batur,12,23,0.024,2
+2019Q2,Jimbaran Beach,11,26,0.006,2
+2019Q2,Nusa Dua Beach,17,85,0.059,0
+2019Q2,Kapten I Wayan Dipta Stadium,2,4,0.0,0
+2019Q2,Bukit Campuhan,10,24,0.101,1
+2019Q2,Bali Zoo,5,8,0.001,0
+2019Q2,Ubud Art Market,1,1,0.0,1
+2019Q3,Git Git Waterfall,5,13,0.0,0
+2019Q3,Nusa Dua Beach,20,170,0.037,0
+2019Q3,Besakih Great Temple,20,118,0.071,1
+2019Q3,Taman Ayun Temple,19,173,0.033,0
+2019Q3,Balangan Beach,14,25,0.003,2
+2019Q3,Seminyak Beach,14,50,0.006,2
+2019Q3,Blue Lagoon Beach,17,74,0.043,1
+2019Q3,Tirta Gangga,17,92,0.022,1
+2019Q3,Padang Padang Beach,18,61,0.015,0
+2019Q3,Tanah Lot,14,32,0.008,1
+2019Q3,Uluwatu Temple,10,13,0.002,1
+2019Q3,Bali Zoo,18,121,0.046,0
+2019Q3,Crystal Bay Nusa Penida,20,154,0.037,1
+2019Q3,Mt Batur,14,54,0.006,2
+2019Q3,Bukit Campuhan,10,26,0.003,0
+2019Q3,Kuta Beach,13,28,0.006,2
+2019Q3,Penida Island,15,59,0.025,2
+2019Q3,Sanur,15,64,0.003,2
+2019Q3,Bajra Sandhi Monument,17,76,0.047,0
+2019Q3,Jimbaran Beach,14,44,0.003,2
+2019Q3,Sacred Monkey Forest Sanctuary,9,17,0.003,0
+2019Q3,Ubud Art Market,3,3,0.0,2
+2019Q3,Kapten I Wayan Dipta Stadium,2,3,0.0,0
+2019Q4,Mt Batur,19,61,0.036,1
+2019Q4,Tirta Gangga,21,257,0.1,0
+2019Q4,Bali Zoo,18,88,0.015,2
+2019Q4,Seminyak Beach,15,44,0.019,2
+2019Q4,Crystal Bay Nusa Penida,18,154,0.013,0
+2019Q4,Jimbaran Beach,13,31,0.003,1
+2019Q4,Penida Island,12,34,0.004,1
+2019Q4,Uluwatu Temple,10,16,0.002,1
+2019Q4,Bajra Sandhi Monument,15,70,0.011,2
+2019Q4,Nusa Dua Beach,20,137,0.024,2
+2019Q4,Besakih Great Temple,19,116,0.019,0
+2019Q4,Tanah Lot,10,19,0.001,2
+2019Q4,Padang Padang Beach,15,49,0.009,1
+2019Q4,Taman Ayun Temple,20,186,0.024,0
+2019Q4,Kuta Beach,15,31,0.036,1
+2019Q4,Sanur,19,73,0.032,1
+2019Q4,Bukit Campuhan,14,46,0.005,0
+2019Q4,Blue Lagoon Beach,17,87,0.014,0
+2019Q4,Balangan Beach,13,22,0.003,1
+2019Q4,Git Git Waterfall,11,21,0.002,1
+2019Q4,Sacred Monkey Forest Sanctuary,12,17,0.002,2
+2019Q4,Ubud Art Market,4,4,0.0,1
+2019Q4,Kapten I Wayan Dipta Stadium,2,3,0.0,0
+2020Q1,Balangan Beach,18,50,0.016,1
+2020Q1,Uluwatu Temple,7,8,0.002,1
+2020Q1,Kuta Beach,17,102,0.012,1
+2020Q1,Taman Ayun Temple,19,166,0.016,0
+2020Q1,Blue Lagoon Beach,18,49,0.015,0
+2020Q1,Bukit Campuhan,14,27,0.001,0
+2020Q1,Besakih Great Temple,20,115,0.021,0
+2020Q1,Tirta Gangga,20,217,0.021,0
+2020Q1,Bali Zoo,17,93,0.017,0
+2020Q1,Padang Padang Beach,19,56,0.017,1
+2020Q1,Seminyak Beach,19,76,0.017,1
+2020Q1,Tanah Lot,14,30,0.011,1
+2020Q1,Crystal Bay Nusa Penida,21,134,0.033,0
+2020Q1,Nusa Dua Beach,18,134,0.007,0
+2020Q1,Sanur,19,86,0.017,1
+2020Q1,Bajra Sandhi Monument,17,70,0.004,0
+2020Q1,Jimbaran Beach,15,74,0.002,1
+2020Q1,Penida Island,19,55,0.016,1
+2020Q1,Sacred Monkey Forest Sanctuary,7,11,0.002,0
+2020Q1,Mt Batur,21,62,0.05,1
+2020Q1,Kapten I Wayan Dipta Stadium,11,13,0.001,1
+2020Q1,Git Git Waterfall,12,16,0.001,0
+2020Q1,Ubud Art Market,6,6,0.0,1
+2020Q2,Bukit Campuhan,1,1,0.0,0
+2020Q2,Kuta Beach,14,24,0.59,0
+2020Q2,Nusa Dua Beach,4,7,0.008,0
+2020Q2,Taman Ayun Temple,3,5,0.002,1
+2020Q2,Seminyak Beach,4,4,0.009,2
+2020Q2,Tirta Gangga,8,10,0.162,2
+2020Q2,Mt Batur,2,2,0.0,2
+2020Q2,Blue Lagoon Beach,4,5,0.108,1
+2020Q2,Bajra Sandhi Monument,6,10,0.126,3
+2020Q2,Bali Zoo,6,8,0.035,3
+2020Q2,Besakih Great Temple,5,8,0.025,1
+2020Q2,Sanur,5,5,0.205,3
+2020Q2,Ubud Art Market,1,1,0.0,3
+2020Q2,Tanah Lot,1,1,0.0,3
+2020Q2,Crystal Bay Nusa Penida,3,4,0.0,2
+2020Q2,Jimbaran Beach,1,1,0.0,0
+2020Q2,Git Git Waterfall,1,1,0.0,2
+2020Q2,Balangan Beach,1,1,0.0,0
+2020Q2,Sacred Monkey Forest Sanctuary,1,1,0.0,1
+2020Q2,Penida Island,1,1,0.0,3
+2020Q3,Balangan Beach,6,14,0.008,0
+2020Q3,Padang Padang Beach,7,13,0.016,0
+2020Q3,Crystal Bay Nusa Penida,7,14,0.06,1
+2020Q3,Mt Batur,7,14,0.118,1
+2020Q3,Seminyak Beach,9,19,0.033,0
+2020Q3,Bajra Sandhi Monument,6,13,0.019,2
+2020Q3,Kuta Beach,15,52,0.333,2
+2020Q3,Tirta Gangga,8,20,0.046,1
+2020Q3,Penida Island,2,4,0.002,1
+2020Q3,Blue Lagoon Beach,6,10,0.02,1
+2020Q3,Sanur,9,25,0.116,2
+2020Q3,Bali Zoo,6,7,0.014,2
+2020Q3,Besakih Great Temple,5,7,0.115,1
+2020Q3,Ubud Art Market,1,1,0.0,1
+2020Q3,Nusa Dua Beach,3,5,0.0,2
+2020Q3,Tanah Lot,1,1,0.0,1
+2020Q3,Taman Ayun Temple,3,3,0.0,2
+2020Q3,Jimbaran Beach,8,15,0.026,2
+2020Q3,Bukit Campuhan,1,1,0.0,2
+2020Q4,Besakih Great Temple,8,20,0.022,2
+2020Q4,Kuta Beach,17,88,0.218,0
+2020Q4,Crystal Bay Nusa Penida,9,19,0.03,1
+2020Q4,Jimbaran Beach,11,29,0.012,0
+2020Q4,Bali Zoo,15,30,0.081,2
+2020Q4,Mt Batur,14,24,0.048,3
+2020Q4,Sanur,13,45,0.024,0
+2020Q4,Tirta Gangga,14,32,0.036,2
+2020Q4,Blue Lagoon Beach,6,10,0.0,3
+2020Q4,Seminyak Beach,10,23,0.012,0
+2020Q4,Taman Ayun Temple,13,21,0.03,2
+2020Q4,Sacred Monkey Forest Sanctuary,1,1,0.0,0
+2020Q4,Nusa Dua Beach,9,13,0.005,0
+2020Q4,Padang Padang Beach,12,22,0.032,3
+2020Q4,Bukit Campuhan,5,7,0.002,2
+2020Q4,Bajra Sandhi Monument,7,8,0.003,2
+2020Q4,Balangan Beach,11,19,0.011,3
+2020Q4,Penida Island,7,13,0.014,1
+2020Q4,Ubud Art Market,4,4,0.004,1
+2020Q4,Uluwatu Temple,2,2,0.0,1
+2021Q1,Bali Zoo,10,18,0.169,1
+2021Q1,Besakih Great Temple,6,9,0.006,0
+2021Q1,Mt Batur,7,11,0.036,0
+2021Q1,Seminyak Beach,5,14,0.01,0
+2021Q1,Kuta Beach,14,41,0.277,2
+2021Q1,Jimbaran Beach,4,6,0.005,2
+2021Q1,Tirta Gangga,9,22,0.152,1
+2021Q1,Ubud Art Market,2,5,0.007,1
+2021Q1,Balangan Beach,5,9,0.016,2
+2021Q1,Sanur,8,18,0.159,2
+2021Q1,Padang Padang Beach,4,8,0.004,2
+2021Q1,Crystal Bay Nusa Penida,6,7,0.028,2
+2021Q1,Penida Island,3,4,0.0,2
+2021Q1,Bajra Sandhi Monument,3,3,0.0,2
+2021Q1,Nusa Dua Beach,6,8,0.053,2
+2021Q1,Blue Lagoon Beach,3,4,0.0,1
+2021Q1,Taman Ayun Temple,6,10,0.029,1
+2021Q1,Bukit Campuhan,2,2,0.009,1
+2021Q1,Kapten I Wayan Dipta Stadium,1,1,0.0,2
+2021Q2,Kuta Beach,11,40,0.097,0
+2021Q2,Mt Batur,10,14,0.147,2
+2021Q2,Penida Island,5,7,0.009,2
+2021Q2,Bajra Sandhi Monument,8,15,0.024,1
+2021Q2,Bali Zoo,6,22,0.042,1
+2021Q2,Tirta Gangga,14,32,0.165,1
+2021Q2,Besakih Great Temple,11,19,0.071,1
+2021Q2,Sanur,9,25,0.03,0
+2021Q2,Bukit Campuhan,3,3,0.006,2
+2021Q2,Ubud Art Market,6,6,0.023,1
+2021Q2,Crystal Bay Nusa Penida,6,6,0.004,1
+2021Q2,Blue Lagoon Beach,4,6,0.006,1
+2021Q2,Seminyak Beach,7,10,0.012,0
+2021Q2,Padang Padang Beach,8,9,0.062,0
+2021Q2,Nusa Dua Beach,5,5,0.02,2
+2021Q2,Balangan Beach,6,11,0.021,2
+2021Q2,Jimbaran Beach,5,8,0.012,2
+2021Q2,Tanah Lot,2,2,0.002,2
+2021Q2,Taman Ayun Temple,6,12,0.011,1
+2021Q3,Jimbaran Beach,13,16,0.196,2
+2021Q3,Kuta Beach,10,21,0.15,2
+2021Q3,Nusa Dua Beach,7,9,0.004,2
+2021Q3,Mt Batur,11,16,0.075,0
+2021Q3,Penida Island,2,2,0.0,0
+2021Q3,Tirta Gangga,12,20,0.126,0
+2021Q3,Besakih Great Temple,10,14,0.03,0
+2021Q3,Balangan Beach,10,11,0.093,1
+2021Q3,Padang Padang Beach,4,5,0.0,1
+2021Q3,Sanur,5,12,0.012,2
+2021Q3,Blue Lagoon Beach,5,6,0.0,1
+2021Q3,Bajra Sandhi Monument,7,7,0.011,0
+2021Q3,Seminyak Beach,8,11,0.016,0
+2021Q3,Taman Ayun Temple,9,13,0.062,0
+2021Q3,Bukit Campuhan,2,2,0.0,1
+2021Q3,Angel's Billabong,4,4,0.013,2
+2021Q3,Crystal Bay Nusa Penida,2,2,0.0,2
+2021Q3,Ubud Art Market,1,1,0.0,2
+2021Q4,Angel's Billabong,15,43,0.171,0
+2021Q4,Crystal Bay Nusa Penida,7,13,0.009,0
+2021Q4,Kuta Beach,17,57,0.13,1
+2021Q4,Tirta Gangga,10,34,0.026,0
+2021Q4,Nusa Dua Beach,5,9,0.003,1
+2021Q4,Seminyak Beach,11,18,0.037,1
+2021Q4,Penida Island,5,12,0.004,0
+2021Q4,Besakih Great Temple,10,21,0.047,0
+2021Q4,Balangan Beach,9,18,0.022,1
+2021Q4,Padang Padang Beach,10,16,0.02,1
+2021Q4,Jimbaran Beach,10,23,0.027,1
+2021Q4,Blue Lagoon Beach,4,4,0.001,0
+2021Q4,Mt Batur,7,10,0.003,1
+2021Q4,Bali Zoo,13,24,0.063,1
+2021Q4,Ubud Art Market,9,16,0.009,1
+2021Q4,Sanur,11,25,0.028,1
+2021Q4,Bukit Campuhan,7,9,0.005,1
+2021Q4,Taman Ayun Temple,8,11,0.006,0
+2021Q4,Bajra Sandhi Monument,7,8,0.007,0
+2021Q4,Tanah Lot,1,1,0.0,0
+2022Q1,Padang Padang Beach,14,18,0.132,2
+2022Q1,Seminyak Beach,11,22,0.016,1
+2022Q1,Ubud Art Market,10,15,0.016,2
+2022Q1,Bajra Sandhi Monument,7,11,0.003,0
+2022Q1,Kuta Beach,15,68,0.047,1
+2022Q1,Sanur,12,24,0.04,1
+2022Q1,Jimbaran Beach,8,17,0.006,1
+2022Q1,Angel's Billabong,12,48,0.025,0
+2022Q1,Blue Lagoon Beach,5,5,0.102,2
+2022Q1,Sacred Monkey Forest Sanctuary,1,1,0.0,2
+2022Q1,Crystal Bay Nusa Penida,7,16,0.004,0
+2022Q1,Bali Zoo,11,29,0.062,0
+2022Q1,Besakih Great Temple,11,15,0.027,0
+2022Q1,Mt Batur,8,10,0.006,1
+2022Q1,Penida Island,12,14,0.044,2
+2022Q1,Tirta Gangga,13,29,0.07,0
+2022Q1,Balangan Beach,13,23,0.086,1
+2022Q1,Taman Ayun Temple,7,7,0.025,2
+2022Q1,Nusa Dua Beach,6,11,0.003,1
+2022Q1,Bukit Campuhan,6,6,0.002,2
+2022Q1,Uluwatu Temple,1,1,0.0,2
+2022Q2,Angel's Billabong,20,115,0.173,2
+2022Q2,Tirta Gangga,20,148,0.077,0
+2022Q2,Kuta Beach,18,110,0.035,1
+2022Q2,Penida Island,7,22,0.001,2
+2022Q2,Balangan Beach,12,31,0.042,1
+2022Q2,Blue Lagoon Beach,9,16,0.007,0
+2022Q2,Mt Batur,13,26,0.018,0
+2022Q2,Jimbaran Beach,11,24,0.007,1
+2022Q2,Seminyak Beach,11,42,0.008,1
+2022Q2,Bajra Sandhi Monument,9,35,0.002,0
+2022Q2,Besakih Great Temple,15,58,0.028,0
+2022Q2,Nusa Dua Beach,10,19,0.002,1
+2022Q2,Sanur,15,56,0.032,1
+2022Q2,Bali Zoo,18,66,0.074,0
+2022Q2,Ubud Art Market,12,23,0.008,1
+2022Q2,Crystal Bay Nusa Penida,10,30,0.005,2
+2022Q2,Padang Padang Beach,13,24,0.011,1
+2022Q2,Taman Ayun Temple,15,50,0.062,0
+2022Q2,Tanah Lot,9,13,0.012,0
+2022Q2,Sacred Monkey Forest Sanctuary,5,13,0.0,0
+2022Q2,Git Git Waterfall,5,6,0.001,0
+2022Q2,Kapten I Wayan Dipta Stadium,2,2,0.0,1
+2022Q2,Bukit Campuhan,2,2,0.0,2
+2022Q2,Uluwatu Temple,1,1,0.0,2
+2022Q3,Besakih Great Temple,17,79,0.044,0
+2022Q3,Sanur,16,61,0.017,2
+2022Q3,Tirta Gangga,23,180,0.085,0
+2022Q3,Bali Zoo,18,56,0.034,0
+2022Q3,Angel's Billabong,21,118,0.051,1
+2022Q3,Kuta Beach,22,121,0.068,2
+2022Q3,Bajra Sandhi Monument,14,41,0.009,2
+2022Q3,Crystal Bay Nusa Penida,14,53,0.01,1
+2022Q3,Sacred Monkey Forest Sanctuary,14,32,0.021,0
+2022Q3,Nusa Dua Beach,9,16,0.006,2
+2022Q3,Taman Ayun Temple,18,81,0.028,0
+2022Q3,Blue Lagoon Beach,12,21,0.006,0
+2022Q3,Git Git Waterfall,7,12,0.001,0
+2022Q3,Mt Batur,14,32,0.008,2
+2022Q3,Jimbaran Beach,12,48,0.004,2
+2022Q3,Balangan Beach,17,46,0.012,2
+2022Q3,Tanah Lot,10,17,0.088,0
+2022Q3,Bukit Campuhan,7,7,0.001,1
+2022Q3,Padang Padang Beach,19,61,0.025,1
+2022Q3,Seminyak Beach,14,40,0.005,2
+2022Q3,Uluwatu Temple,10,19,0.002,0
+2022Q3,Ubud Art Market,8,12,0.001,1
+2022Q3,Penida Island,13,24,0.006,1
+2022Q3,Kapten I Wayan Dipta Stadium,4,4,0.0,0
+2022Q3,Ulun Danu Beratan Temple,1,1,0.0,0
+2022Q4,Bali Zoo,14,55,0.023,0
+2022Q4,Ulun Danu Beratan Temple,19,110,0.049,0
+2022Q4,Bajra Sandhi Monument,12,36,0.011,0
+2022Q4,Kuta Beach,18,100,0.023,1
+2022Q4,Sanur,12,33,0.004,1
+2022Q4,Crystal Bay Nusa Penida,14,48,0.01,2
+2022Q4,Mt Batur,14,39,0.032,2
+2022Q4,Tirta Gangga,22,158,0.058,0
+2022Q4,Angel's Billabong,15,78,0.014,2
+2022Q4,Git Git Waterfall,7,8,0.002,0
+2022Q4,Penida Island,9,20,0.003,2
+2022Q4,Taman Ayun Temple,19,68,0.112,0
+2022Q4,Besakih Great Temple,21,71,0.053,0
+2022Q4,Jimbaran Beach,16,36,0.013,1
+2022Q4,Padang Padang Beach,14,26,0.089,1
+2022Q4,Seminyak Beach,17,46,0.025,1
+2022Q4,Sacred Monkey Forest Sanctuary,12,19,0.025,3
+2022Q4,Tanah Lot,10,18,0.007,3
+2022Q4,Ubud Art Market,12,18,0.012,2
+2022Q4,Blue Lagoon Beach,12,18,0.013,0
+2022Q4,Uluwatu Temple,7,7,0.002,3
+2022Q4,Nusa Dua Beach,11,19,0.004,1
+2022Q4,Bukit Campuhan,4,5,0.001,2
+2022Q4,Ceking Rice Terrace,1,1,0.0,0
+2022Q4,Balangan Beach,13,24,0.008,1
+2022Q4,Garuda Wisnu Kencana Cultural Park,1,1,0.0,1
+2023Q1,Besakih Great Temple,17,82,0.012,0
+2023Q1,Tirta Gangga,21,225,0.027,0
+2023Q1,Bali Zoo,22,116,0.031,0
+2023Q1,Penglipuran Village,15,66,0.01,0
+2023Q1,Mt Batur,16,27,0.012,1
+2023Q1,Taman Ayun Temple,16,123,0.012,0
+2023Q1,Ulun Danu Beratan Temple,25,402,0.149,0
+2023Q1,Crystal Bay Nusa Penida,12,34,0.005,2
+2023Q1,Padang Padang Beach,15,46,0.009,1
+2023Q1,Ubud Art Market,19,35,0.026,1
+2023Q1,Uluwatu Temple,11,23,0.003,1
+2023Q1,Kuta Beach,23,122,0.108,1
+2023Q1,Jimbaran Beach,16,58,0.01,1
+2023Q1,Sanur,16,61,0.013,1
+2023Q1,Balangan Beach,11,27,0.001,1
+2023Q1,Seminyak Beach,17,57,0.012,1
+2023Q1,Blue Lagoon Beach,13,26,0.005,0
+2023Q1,Sacred Monkey Forest Sanctuary,14,29,0.009,0
+2023Q1,Angel's Billabong,18,89,0.035,2
+2023Q1,Nusa Dua Beach,12,34,0.004,1
+2023Q1,Bukit Campuhan,11,11,0.011,1
+2023Q1,Git Git Waterfall,3,6,0.0,2
+2023Q1,Bajra Sandhi Monument,13,58,0.004,0
+2023Q1,Tanah Lot,8,18,0.0,0
+2023Q1,Penida Island,10,13,0.002,2
+2023Q1,Garuda Wisnu Kencana Cultural Park,1,1,0.0,1
+2023Q1,Kapten I Wayan Dipta Stadium,1,1,0.0,0
+2023Q2,Penglipuran Village,23,321,0.019,0
+2023Q2,Ulun Danu Beratan Temple,25,895,0.018,0
+2023Q2,Besakih Great Temple,22,195,0.007,0
+2023Q2,Sacred Monkey Forest Sanctuary,26,634,0.044,0
+2023Q2,Tirta Gangga,24,606,0.013,0
+2023Q2,Angel's Billabong,22,221,0.006,0
+2023Q2,Sanur,20,54,0.017,2
+2023Q2,Seminyak Beach,24,127,0.044,2
+2023Q2,Jimbaran Beach,22,106,0.008,2
+2023Q2,Bajra Sandhi Monument,20,92,0.005,0
+2023Q2,Taman Ayun Temple,23,266,0.026,0
+2023Q2,Mt Batur,20,108,0.005,0
+2023Q2,Bali Zoo,19,176,0.012,0
+2023Q2,Ubud Art Market,22,138,0.01,0
+2023Q2,Crystal Bay Nusa Penida,18,91,0.002,1
+2023Q2,Kuta Beach,25,230,0.024,2
+2023Q2,Penida Island,16,50,0.0,1
+2023Q2,Blue Lagoon Beach,18,50,0.006,2
+2023Q2,Padang Padang Beach,23,99,0.015,2
+2023Q2,Uluwatu Temple,17,53,0.007,2
+2023Q2,Balangan Beach,16,65,0.004,2
+2023Q2,Tanah Lot,20,60,0.014,2
+2023Q2,Git Git Waterfall,16,46,0.002,0
+2023Q2,Nusa Dua Beach,18,71,0.007,2
+2023Q2,Bukit Campuhan,10,23,0.001,2
+2023Q2,Kapten I Wayan Dipta Stadium,7,7,0.001,2
+2023Q2,Garuda Wisnu Kencana Cultural Park,11,11,0.004,2
+2023Q2,Ceking Rice Terrace,3,3,0.0,2
+2023Q3,Tirta Gangga,25,674,0.018,1
+2023Q3,Ulun Danu Beratan Temple,27,1099,0.058,1
+2023Q3,Sacred Monkey Forest Sanctuary,26,982,0.02,1
+2023Q3,Kuta Beach,25,276,0.014,2
+2023Q3,Sanur,20,131,0.002,2
+2023Q3,Besakih Great Temple,25,288,0.015,1
+2023Q3,Mt Batur,24,133,0.036,2
+2023Q3,Bali Zoo,19,232,0.005,1
+2023Q3,Angel's Billabong,24,295,0.009,1
+2023Q3,Balangan Beach,19,50,0.007,2
+2023Q3,Taman Ayun Temple,24,326,0.011,1
+2023Q3,Padang Padang Beach,24,176,0.015,2
+2023Q3,Bajra Sandhi Monument,17,67,0.001,1
+2023Q3,Ubud Art Market,23,165,0.008,1
+2023Q3,Penglipuran Village,23,330,0.012,1
+2023Q3,Bukit Campuhan,10,19,0.002,0
+2023Q3,Tanah Lot,24,240,0.016,1
+2023Q3,Jimbaran Beach,23,104,0.006,2
+2023Q3,Uluwatu Temple,20,68,0.081,0
+2023Q3,Penida Island,21,64,0.003,2
+2023Q3,Ceking Rice Terrace,17,30,0.002,2
+2023Q3,Seminyak Beach,21,103,0.004,2
+2023Q3,Crystal Bay Nusa Penida,20,166,0.002,2
+2023Q3,Nusa Dua Beach,19,62,0.001,2
+2023Q3,Git Git Waterfall,9,43,0.0,1
+2023Q3,Garuda Wisnu Kencana Cultural Park,12,20,0.002,0
+2023Q3,Blue Lagoon Beach,18,64,0.004,1
+2023Q3,Tirta Empul Temple,1,1,0.0,0
+2023Q3,Kapten I Wayan Dipta Stadium,2,2,0.0,2
+2023Q4,Garuda Wisnu Kencana Cultural Park,14,25,0.0,0
+2023Q4,Uluwatu Temple,20,86,0.007,0
+2023Q4,Besakih Great Temple,24,241,0.012,2
+2023Q4,Kuta Beach,24,234,0.01,0
+2023Q4,Padang Padang Beach,22,81,0.008,0
+2023Q4,Penglipuran Village,26,375,0.094,2
+2023Q4,Sacred Monkey Forest Sanctuary,26,759,0.026,1
+2023Q4,Sanur,23,98,0.01,0
+2023Q4,Seminyak Beach,21,97,0.006,0
+2023Q4,Tanah Lot,27,1282,0.06,2
+2023Q4,Tirta Gangga,25,561,0.023,1
+2023Q4,Ulun Danu Beratan Temple,27,1175,0.06,2
+2023Q4,Angel's Billabong,21,213,0.004,1
+2023Q4,Bali Zoo,21,179,0.007,1
+2023Q4,Mt Batur,21,100,0.004,0
+2023Q4,Crystal Bay Nusa Penida,18,92,0.001,1
+2023Q4,Bajra Sandhi Monument,21,135,0.005,2
+2023Q4,Taman Ayun Temple,21,326,0.01,2
+2023Q4,Blue Lagoon Beach,18,67,0.002,1
+2023Q4,Ubud Art Market,22,162,0.008,1
+2023Q4,Jimbaran Beach,16,63,0.003,0
+2023Q4,Penida Island,15,35,0.001,0
+2023Q4,Bukit Campuhan,12,25,0.001,0
+2023Q4,Kapten I Wayan Dipta Stadium,1,1,0.0,2
+2023Q4,Nusa Dua Beach,18,36,0.002,0
+2023Q4,Git Git Waterfall,5,13,0.0,2
+2023Q4,Balangan Beach,16,29,0.003,0
+2023Q4,Ceking Rice Terrace,11,20,0.0,1
+2023Q4,Tirta Empul Temple,2,2,0.0,2
+2024Q1,Sacred Monkey Forest Sanctuary,25,454,0.026,0
+2024Q1,Tirta Gangga,26,308,0.034,0
+2024Q1,Ulun Danu Beratan Temple,27,827,0.048,1
+2024Q1,Bali Zoo,18,153,0.004,0
+2024Q1,Jimbaran Beach,21,81,0.009,2
+2024Q1,Angel's Billabong,24,174,0.017,1
+2024Q1,Ceking Rice Terrace,14,48,0.001,0
+2024Q1,Tanah Lot,28,908,0.081,1
+2024Q1,Balangan Beach,15,28,0.002,2
+2024Q1,Kuta Beach,23,221,0.013,2
+2024Q1,Besakih Great Temple,19,136,0.01,1
+2024Q1,Mt Batur,22,78,0.025,0
+2024Q1,Ubud Art Market,22,113,0.016,0
+2024Q1,Bajra Sandhi Monument,14,64,0.001,1
+2024Q1,Garuda Wisnu Kencana Cultural Park,22,210,0.027,1
+2024Q1,Seminyak Beach,18,77,0.005,2
+2024Q1,Taman Ayun Temple,20,212,0.016,1
+2024Q1,Padang Padang Beach,19,66,0.006,2
+2024Q1,Uluwatu Temple,22,96,0.012,2
+2024Q1,Penglipuran Village,18,263,0.016,1
+2024Q1,Penida Island,15,25,0.002,0
+2024Q1,Sanur,16,53,0.003,2
+2024Q1,Nusa Dua Beach,11,28,0.001,2
+2024Q1,Kapten I Wayan Dipta Stadium,3,4,0.0,1
+2024Q1,Blue Lagoon Beach,20,51,0.011,2
+2024Q1,Crystal Bay Nusa Penida,18,49,0.004,2
+2024Q1,Bukit Campuhan,5,7,0.0,0
+2024Q1,Git Git Waterfall,8,15,0.0,1
+2024Q1,Tirta Empul Temple,5,5,0.0,0
+2024Q2,Kuta Beach,24,257,0.009,2
+2024Q2,Sanur,20,77,0.005,2
+2024Q2,Padang Padang Beach,22,94,0.006,2
+2024Q2,Penglipuran Village,24,362,0.015,0
+2024Q2,Ulun Danu Beratan Temple,26,1126,0.018,0
+2024Q2,Mt Batur,20,72,0.004,2
+2024Q2,Tanah Lot,26,1165,0.018,0
+2024Q2,Sacred Monkey Forest Sanctuary,24,541,0.013,1
+2024Q2,Taman Ayun Temple,26,299,0.018,0
+2024Q2,Angel's Billabong,23,227,0.007,2
+2024Q2,Balangan Beach,20,61,0.003,2
+2024Q2,Bali Zoo,20,190,0.005,1
+2024Q2,Jimbaran Beach,18,91,0.003,2
+2024Q2,Ceking Rice Terrace,20,134,0.008,1
+2024Q2,Garuda Wisnu Kencana Cultural Park,27,668,0.151,0
+2024Q2,Tirta Gangga,25,482,0.011,1
+2024Q2,Ubud Art Market,23,139,0.014,1
+2024Q2,Uluwatu Temple,23,221,0.008,2
+2024Q2,Besakih Great Temple,20,193,0.005,1
+2024Q2,Kapten I Wayan Dipta Stadium,1,1,0.0,0
+2024Q2,Bukit Campuhan,8,15,0.0,1
+2024Q2,Bajra Sandhi Monument,15,79,0.001,0
+2024Q2,Crystal Bay Nusa Penida,19,73,0.002,2
+2024Q2,Penida Island,16,35,0.001,2
+2024Q2,Seminyak Beach,21,66,0.006,2
+2024Q2,Git Git Waterfall,15,37,0.001,2
+2024Q2,Blue Lagoon Beach,17,51,0.006,1
+2024Q2,Nusa Dua Beach,14,31,0.001,2
+2024Q2,Tirta Empul Temple,1,1,0.0,0
+2024Q3,Garuda Wisnu Kencana Cultural Park,25,826,0.013,0
+2024Q3,Tirta Gangga,25,605,0.011,1
+2024Q3,Ceking Rice Terrace,23,211,0.006,1
+2024Q3,Ulun Danu Beratan Temple,29,1353,0.047,0
+2024Q3,Seminyak Beach,24,129,0.009,2
+2024Q3,Uluwatu Temple,27,1034,0.025,0
+2024Q3,Tanah Lot,28,1305,0.032,0
+2024Q3,Besakih Great Temple,23,285,0.005,1
+2024Q3,Ubud Art Market,25,162,0.025,1
+2024Q3,Bali Zoo,22,181,0.003,1
+2024Q3,Sacred Monkey Forest Sanctuary,29,820,0.047,1
+2024Q3,Taman Ayun Temple,21,318,0.012,0
+2024Q3,Tegenungan Waterfall,21,253,0.005,1
+2024Q3,Penglipuran Village,24,397,0.014,0
+2024Q3,Git Git Waterfall,11,29,0.0,0
+2024Q3,Kuta Beach,26,247,0.015,2
+2024Q3,Angel's Billabong,24,356,0.005,1
+2024Q3,Blue Lagoon Beach,23,96,0.009,1
+2024Q3,Mt Batur,24,134,0.008,1
+2024Q3,Balangan Beach,16,45,0.001,2
+2024Q3,Jimbaran Beach,22,103,0.007,2
+2024Q3,Bajra Sandhi Monument,16,69,0.001,2
+2024Q3,Crystal Bay Nusa Penida,23,138,0.004,1
+2024Q3,Sanur,19,64,0.002,2
+2024Q3,Padang Padang Beach,20,117,0.009,2
+2024Q3,Bukit Campuhan,10,20,0.0,1
+2024Q3,Penida Island,16,41,0.0,1
+2024Q3,Nusa Dua Beach,8,12,0.0,2
+2024Q3,Tirta Empul Temple,5,6,0.0,0
+2024Q3,Kapten I Wayan Dipta Stadium,5,6,0.0,0
+2024Q4,Ceking Rice Terrace,29,588,0.02,0
+2024Q4,Nusa Dua Beach,22,63,0.003,1
+2024Q4,Tegenungan Waterfall,29,552,0.015,0
+2024Q4,Uluwatu Temple,31,792,0.031,2
+2024Q4,Bukit Campuhan,26,177,0.005,0
+2024Q4,Mt Batur,26,122,0.01,0
+2024Q4,Sacred Monkey Forest Sanctuary,29,502,0.02,0
+2024Q4,Blue Lagoon Beach,15,38,0.0,0
+2024Q4,Tirta Gangga,27,388,0.008,0
+2024Q4,Kuta Beach,26,193,0.011,1
+2024Q4,Garuda Wisnu Kencana Cultural Park,29,623,0.016,2
+2024Q4,Ulun Danu Beratan Temple,30,764,0.019,2
+2024Q4,Angel's Billabong,26,184,0.007,0
+2024Q4,Pandawa Beach,27,197,0.007,1
+2024Q4,Penglipuran Village,27,527,0.016,2
+2024Q4,Taman Ayun Temple,23,164,0.016,2
+2024Q4,Padang Padang Beach,23,113,0.003,1
+2024Q4,Tanah Lot,28,870,0.009,2
+2024Q4,Ubud Art Market,24,102,0.003,1
+2024Q4,Atlas Beach Club,22,136,0.003,1
+2024Q4,Besakih Great Temple,30,264,0.019,0
+2024Q4,FINNS Beach Club,25,160,0.004,1
+2024Q4,Jimbaran Beach,18,37,0.001,1
+2024Q4,Sanur,22,60,0.063,1
+2024Q4,Bajra Sandhi Monument,17,60,0.004,2
+2024Q4,Kapten I Wayan Dipta Stadium,6,7,0.0,2
+2024Q4,Seminyak Beach,24,95,0.005,1
+2024Q4,Bali Zoo,25,159,0.01,0
+2024Q4,Penida Island,22,39,0.003,0
+2024Q4,Tirta Empul Temple,12,18,0.0,0
+2024Q4,Balangan Beach,14,20,0.001,1
+2024Q4,Git Git Waterfall,9,11,0.0,0
+2024Q4,Crystal Bay Nusa Penida,1,1,0.0,1

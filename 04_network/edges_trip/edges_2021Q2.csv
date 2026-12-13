@@ -1,0 +1,67 @@
+Source,Target,weight
+Kuta Beach,Mt Batur,2
+Kuta Beach,Penida Island,2
+Kuta Beach,Besakih Great Temple,2
+Kuta Beach,Sanur,14
+Kuta Beach,Bali Zoo,7
+Kuta Beach,Seminyak Beach,4
+Kuta Beach,Ubud Art Market,1
+Kuta Beach,Padang Padang Beach,2
+Kuta Beach,Bajra Sandhi Monument,2
+Kuta Beach,Tirta Gangga,3
+Kuta Beach,Jimbaran Beach,1
+Mt Batur,Penida Island,2
+Mt Batur,Tanah Lot,1
+Mt Batur,Balangan Beach,1
+Mt Batur,Sanur,3
+Mt Batur,Besakih Great Temple,1
+Mt Batur,Taman Ayun Temple,1
+Mt Batur,Tirta Gangga,1
+Mt Batur,Bukit Campuhan,1
+Mt Batur,Nusa Dua Beach,1
+Penida Island,Padang Padang Beach,1
+Penida Island,Balangan Beach,1
+Penida Island,Jimbaran Beach,1
+Bajra Sandhi Monument,Bali Zoo,4
+Bajra Sandhi Monument,Crystal Bay Nusa Penida,1
+Bajra Sandhi Monument,Tirta Gangga,3
+Bajra Sandhi Monument,Padang Padang Beach,1
+Bajra Sandhi Monument,Sanur,2
+Bajra Sandhi Monument,Besakih Great Temple,1
+Bajra Sandhi Monument,Taman Ayun Temple,1
+Bali Zoo,Tirta Gangga,7
+Bali Zoo,Blue Lagoon Beach,2
+Bali Zoo,Tanah Lot,1
+Bali Zoo,Sanur,1
+Tirta Gangga,Crystal Bay Nusa Penida,1
+Tirta Gangga,Blue Lagoon Beach,2
+Tirta Gangga,Nusa Dua Beach,1
+Tirta Gangga,Taman Ayun Temple,4
+Tirta Gangga,Padang Padang Beach,1
+Tirta Gangga,Besakih Great Temple,4
+Tirta Gangga,Balangan Beach,2
+Tirta Gangga,Ubud Art Market,1
+Tirta Gangga,Sanur,1
+Tirta Gangga,Seminyak Beach,1
+Besakih Great Temple,Crystal Bay Nusa Penida,1
+Besakih Great Temple,Ubud Art Market,1
+Besakih Great Temple,Taman Ayun Temple,4
+Besakih Great Temple,Balangan Beach,2
+Besakih Great Temple,Blue Lagoon Beach,1
+Besakih Great Temple,Sanur,1
+Besakih Great Temple,Seminyak Beach,1
+Sanur,Padang Padang Beach,1
+Sanur,Seminyak Beach,1
+Sanur,Crystal Bay Nusa Penida,1
+Bukit Campuhan,Ubud Art Market,1
+Bukit Campuhan,Padang Padang Beach,1
+Ubud Art Market,Seminyak Beach,1
+Ubud Art Market,Taman Ayun Temple,1
+Crystal Bay Nusa Penida,Taman Ayun Temple,1
+Crystal Bay Nusa Penida,Seminyak Beach,1
+Blue Lagoon Beach,Nusa Dua Beach,1
+Seminyak Beach,Padang Padang Beach,1
+Padang Padang Beach,Jimbaran Beach,1
+Nusa Dua Beach,Balangan Beach,1
+Nusa Dua Beach,Jimbaran Beach,1
+Balangan Beach,Jimbaran Beach,4

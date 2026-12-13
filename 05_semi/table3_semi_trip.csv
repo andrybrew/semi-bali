@@ -1,0 +1,31 @@
+dest,n,HV,S,zHV,zS,SEMI,qcode,SEMI_lo90,SEMI_hi90,quadrant_stability,quadrant,label_v1
+Bukit Campuhan,1557,44.7,0.567,1.77,-0.35,2.12,HL,1.71,2.49,94.0,"Distinctive, weakly embedded",Hidden gem
+Blue Lagoon Beach,2658,34.8,0.451,1.07,-0.86,1.93,HL,1.59,2.21,100.0,"Distinctive, weakly embedded",Hidden gem
+Besakih Great Temple,167,41.9,0.582,1.57,-0.28,1.86,HL,1.35,2.27,98.0,"Distinctive, weakly embedded",Hidden gem
+Garuda Wisnu Kencana Cultural Park,2315,32.3,0.539,0.89,-0.47,1.36,HL,1.18,1.51,100.0,"Distinctive, weakly embedded",Hidden gem
+Penglipuran Village,459,26.1,0.543,0.46,-0.45,0.91,HL,0.64,1.18,100.0,"Distinctive, weakly embedded",Hidden gem
+Balangan Beach,1524,19.9,0.538,0.02,-0.47,0.49,HL,-0.0,0.93,57.0,"Distinctive, weakly embedded",Hidden gem
+Tanah Lot,6414,23.7,0.605,0.29,-0.18,0.47,HL,0.33,0.59,100.0,"Distinctive, weakly embedded",Hidden gem
+Mt Batur,2788,57.4,0.678,2.67,0.14,2.53,HH,2.1,2.92,71.0,Distinctive and embedded,Iconic anchor
+Uluwatu Temple,2765,34.5,0.685,1.05,0.17,0.88,HH,0.67,1.08,95.0,Distinctive and embedded,Iconic anchor
+Ulun Danu Beratan Temple,7753,26.9,0.688,0.51,0.18,0.33,HH,0.19,0.48,99.0,Distinctive and embedded,Iconic anchor
+Taman Ayun Temple,2895,44.6,1.141,1.76,2.16,-0.39,HH,-0.72,0.03,100.0,Distinctive and embedded,Iconic anchor
+Crystal Bay Nusa Penida,4559,20.3,0.9,0.04,1.1,-1.06,HH,-1.6,-0.48,83.0,Distinctive and embedded,Iconic anchor
+Padang Padang Beach,110,18.2,0.674,-0.11,0.12,-0.22,LH,-0.75,0.3,46.0,"Generic, embedded",Generic hub
+Tegenungan Waterfall,613,14.0,0.688,-0.4,0.18,-0.58,LH,-0.88,-0.28,88.0,"Generic, embedded",Generic hub
+Ubud Art Market,1371,13.9,0.694,-0.41,0.21,-0.61,LH,-0.93,-0.28,86.0,"Generic, embedded",Generic hub
+Tirta Gangga,6914,12.4,0.711,-0.52,0.28,-0.8,LH,-0.98,-0.6,100.0,"Generic, embedded",Generic hub
+Seminyak Beach,2255,8.9,0.706,-0.76,0.26,-1.02,LH,-1.37,-0.65,86.0,"Generic, embedded",Generic hub
+Nusa Dua Beach,2995,7.0,0.75,-0.89,0.45,-1.34,LH,-2.02,-0.69,86.0,"Generic, embedded",Generic hub
+Git Git Waterfall,679,19.1,0.958,-0.04,1.36,-1.4,LH,-2.29,-0.48,63.0,"Generic, embedded",Generic hub
+Ceking Rice Terrace,376,14.4,0.95,-0.38,1.32,-1.7,LH,-2.05,-1.3,100.0,"Generic, embedded",Generic hub
+Jimbaran Beach,1831,4.3,0.8,-1.09,0.67,-1.75,LH,-2.19,-1.3,100.0,"Generic, embedded",Generic hub
+Angel's Billabong,2338,8.3,0.877,-0.8,1.0,-1.81,LH,-2.1,-1.49,100.0,"Generic, embedded",Generic hub
+Pandawa Beach,139,7.9,1.059,-0.83,1.8,-2.63,LH,-3.34,-1.73,100.0,"Generic, embedded",Generic hub
+Atlas Beach Club,1226,0.7,0.121,-1.35,-2.3,0.95,LL,0.72,1.1,100.0,"Generic, weakly embedded",Marginal
+FINNS Beach Club,928,2.4,0.186,-1.22,-2.01,0.79,LL,0.55,0.92,100.0,"Generic, weakly embedded",Marginal
+Bali Zoo,7164,4.6,0.255,-1.07,-1.71,0.64,LL,0.46,0.74,100.0,"Generic, weakly embedded",Marginal
+Penida Island,1643,16.1,0.53,-0.25,-0.51,0.26,LL,-0.31,0.77,93.0,"Generic, weakly embedded",Marginal
+Sanur,3033,9.3,0.455,-0.74,-0.84,0.1,LL,-0.23,0.38,100.0,"Generic, weakly embedded",Marginal
+Kuta Beach,6229,13.5,0.578,-0.44,-0.3,-0.14,LL,-0.35,0.05,99.0,"Generic, weakly embedded",Marginal
+Sacred Monkey Forest Sanctuary,6252,8.2,0.5,-0.81,-0.64,-0.17,LL,-0.3,-0.06,100.0,"Generic, weakly embedded",Marginal

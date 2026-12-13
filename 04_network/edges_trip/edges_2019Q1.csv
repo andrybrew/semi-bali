@@ -1,0 +1,101 @@
+Source,Target,weight
+Bajra Sandhi Monument,Crystal Bay Nusa Penida,8
+Bajra Sandhi Monument,Sanur,11
+Bajra Sandhi Monument,Nusa Dua Beach,18
+Bajra Sandhi Monument,Besakih Great Temple,7
+Bajra Sandhi Monument,Jimbaran Beach,3
+Bajra Sandhi Monument,Kuta Beach,5
+Bajra Sandhi Monument,Blue Lagoon Beach,3
+Bajra Sandhi Monument,Penida Island,1
+Bajra Sandhi Monument,Ubud Art Market,1
+Bajra Sandhi Monument,Bukit Campuhan,2
+Bajra Sandhi Monument,Balangan Beach,2
+Bajra Sandhi Monument,Git Git Waterfall,1
+Bajra Sandhi Monument,Seminyak Beach,1
+Bajra Sandhi Monument,Mt Batur,1
+Bajra Sandhi Monument,Tanah Lot,1
+Crystal Bay Nusa Penida,Nusa Dua Beach,12
+Crystal Bay Nusa Penida,Seminyak Beach,3
+Crystal Bay Nusa Penida,Sanur,9
+Crystal Bay Nusa Penida,Blue Lagoon Beach,9
+Crystal Bay Nusa Penida,Mt Batur,5
+Crystal Bay Nusa Penida,Penida Island,13
+Crystal Bay Nusa Penida,Kuta Beach,7
+Crystal Bay Nusa Penida,Besakih Great Temple,3
+Crystal Bay Nusa Penida,Jimbaran Beach,2
+Crystal Bay Nusa Penida,Balangan Beach,2
+Crystal Bay Nusa Penida,Bukit Campuhan,2
+Crystal Bay Nusa Penida,Padang Padang Beach,2
+Crystal Bay Nusa Penida,Tanah Lot,2
+Crystal Bay Nusa Penida,Sacred Monkey Forest Sanctuary,1
+Nusa Dua Beach,Penida Island,3
+Nusa Dua Beach,Balangan Beach,3
+Nusa Dua Beach,Sanur,8
+Nusa Dua Beach,Blue Lagoon Beach,6
+Nusa Dua Beach,Ubud Art Market,1
+Nusa Dua Beach,Padang Padang Beach,2
+Nusa Dua Beach,Bukit Campuhan,3
+Nusa Dua Beach,Kuta Beach,5
+Nusa Dua Beach,Tanah Lot,2
+Nusa Dua Beach,Jimbaran Beach,8
+Nusa Dua Beach,Seminyak Beach,4
+Nusa Dua Beach,Besakih Great Temple,2
+Nusa Dua Beach,Uluwatu Temple,1
+Nusa Dua Beach,Mt Batur,2
+Nusa Dua Beach,Sacred Monkey Forest Sanctuary,1
+Nusa Dua Beach,Git Git Waterfall,1
+Penida Island,Blue Lagoon Beach,4
+Penida Island,Mt Batur,1
+Penida Island,Kuta Beach,1
+Penida Island,Sanur,1
+Penida Island,Git Git Waterfall,1
+Penida Island,Padang Padang Beach,1
+Penida Island,Balangan Beach,1
+Mt Batur,Sanur,4
+Mt Batur,Jimbaran Beach,3
+Mt Batur,Tanah Lot,3
+Mt Batur,Besakih Great Temple,2
+Mt Batur,Blue Lagoon Beach,1
+Mt Batur,Kuta Beach,4
+Mt Batur,Seminyak Beach,2
+Mt Batur,Bukit Campuhan,1
+Sanur,Blue Lagoon Beach,4
+Sanur,Jimbaran Beach,5
+Sanur,Bukit Campuhan,3
+Sanur,Seminyak Beach,3
+Sanur,Besakih Great Temple,2
+Sanur,Kuta Beach,2
+Sanur,Balangan Beach,3
+Sanur,Padang Padang Beach,1
+Blue Lagoon Beach,Jimbaran Beach,3
+Blue Lagoon Beach,Besakih Great Temple,1
+Blue Lagoon Beach,Kuta Beach,4
+Blue Lagoon Beach,Tanah Lot,1
+Blue Lagoon Beach,Seminyak Beach,1
+Blue Lagoon Beach,Bukit Campuhan,1
+Blue Lagoon Beach,Git Git Waterfall,1
+Jimbaran Beach,Seminyak Beach,7
+Jimbaran Beach,Balangan Beach,2
+Jimbaran Beach,Padang Padang Beach,3
+Jimbaran Beach,Kuta Beach,3
+Jimbaran Beach,Ubud Art Market,1
+Jimbaran Beach,Git Git Waterfall,1
+Jimbaran Beach,Tanah Lot,1
+Balangan Beach,Bukit Campuhan,1
+Balangan Beach,Padang Padang Beach,2
+Bukit Campuhan,Besakih Great Temple,2
+Bukit Campuhan,Padang Padang Beach,1
+Bukit Campuhan,Kuta Beach,2
+Bukit Campuhan,Seminyak Beach,1
+Seminyak Beach,Git Git Waterfall,1
+Seminyak Beach,Sacred Monkey Forest Sanctuary,1
+Seminyak Beach,Kuta Beach,1
+Seminyak Beach,Ubud Art Market,1
+Kuta Beach,Besakih Great Temple,3
+Kuta Beach,Kapten I Wayan Dipta Stadium,1
+Kuta Beach,Sacred Monkey Forest Sanctuary,1
+Besakih Great Temple,Kapten I Wayan Dipta Stadium,1
+Besakih Great Temple,Sacred Monkey Forest Sanctuary,2
+Git Git Waterfall,Tanah Lot,1
+Tanah Lot,Uluwatu Temple,1
+Tanah Lot,Sacred Monkey Forest Sanctuary,1

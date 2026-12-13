@@ -1,0 +1,185 @@
+Source,Target,weight
+Balangan Beach,Uluwatu Temple,1
+Balangan Beach,Taman Ayun Temple,3
+Balangan Beach,Padang Padang Beach,4
+Balangan Beach,Jimbaran Beach,6
+Balangan Beach,Kuta Beach,5
+Balangan Beach,Tirta Gangga,5
+Balangan Beach,Blue Lagoon Beach,3
+Balangan Beach,Seminyak Beach,1
+Balangan Beach,Nusa Dua Beach,3
+Balangan Beach,Kapten I Wayan Dipta Stadium,2
+Balangan Beach,Mt Batur,3
+Balangan Beach,Sanur,3
+Balangan Beach,Bajra Sandhi Monument,1
+Balangan Beach,Besakih Great Temple,5
+Balangan Beach,Crystal Bay Nusa Penida,1
+Balangan Beach,Git Git Waterfall,1
+Balangan Beach,Penida Island,2
+Balangan Beach,Tanah Lot,1
+Uluwatu Temple,Padang Padang Beach,2
+Uluwatu Temple,Seminyak Beach,1
+Uluwatu Temple,Tanah Lot,1
+Uluwatu Temple,Crystal Bay Nusa Penida,1
+Uluwatu Temple,Sacred Monkey Forest Sanctuary,1
+Uluwatu Temple,Mt Batur,1
+Kuta Beach,Taman Ayun Temple,14
+Kuta Beach,Bali Zoo,5
+Kuta Beach,Bajra Sandhi Monument,8
+Kuta Beach,Blue Lagoon Beach,3
+Kuta Beach,Jimbaran Beach,7
+Kuta Beach,Padang Padang Beach,6
+Kuta Beach,Tirta Gangga,9
+Kuta Beach,Penida Island,3
+Kuta Beach,Seminyak Beach,12
+Kuta Beach,Crystal Bay Nusa Penida,7
+Kuta Beach,Nusa Dua Beach,12
+Kuta Beach,Mt Batur,2
+Kuta Beach,Sanur,5
+Kuta Beach,Besakih Great Temple,2
+Kuta Beach,Kapten I Wayan Dipta Stadium,1
+Kuta Beach,Ubud Art Market,1
+Taman Ayun Temple,Tirta Gangga,40
+Taman Ayun Temple,Bajra Sandhi Monument,17
+Taman Ayun Temple,Nusa Dua Beach,21
+Taman Ayun Temple,Crystal Bay Nusa Penida,7
+Taman Ayun Temple,Penida Island,3
+Taman Ayun Temple,Mt Batur,5
+Taman Ayun Temple,Bukit Campuhan,3
+Taman Ayun Temple,Sacred Monkey Forest Sanctuary,2
+Taman Ayun Temple,Tanah Lot,5
+Taman Ayun Temple,Jimbaran Beach,2
+Taman Ayun Temple,Blue Lagoon Beach,3
+Taman Ayun Temple,Bali Zoo,13
+Taman Ayun Temple,Besakih Great Temple,15
+Taman Ayun Temple,Git Git Waterfall,3
+Taman Ayun Temple,Seminyak Beach,3
+Taman Ayun Temple,Padang Padang Beach,2
+Taman Ayun Temple,Sanur,5
+Blue Lagoon Beach,Bukit Campuhan,1
+Blue Lagoon Beach,Tirta Gangga,12
+Blue Lagoon Beach,Tanah Lot,1
+Blue Lagoon Beach,Bali Zoo,4
+Blue Lagoon Beach,Crystal Bay Nusa Penida,7
+Blue Lagoon Beach,Sanur,3
+Blue Lagoon Beach,Kapten I Wayan Dipta Stadium,1
+Blue Lagoon Beach,Mt Batur,3
+Blue Lagoon Beach,Padang Padang Beach,1
+Blue Lagoon Beach,Sacred Monkey Forest Sanctuary,1
+Blue Lagoon Beach,Besakih Great Temple,2
+Blue Lagoon Beach,Bajra Sandhi Monument,1
+Blue Lagoon Beach,Nusa Dua Beach,1
+Blue Lagoon Beach,Seminyak Beach,1
+Blue Lagoon Beach,Penida Island,1
+Bukit Campuhan,Crystal Bay Nusa Penida,3
+Bukit Campuhan,Mt Batur,2
+Bukit Campuhan,Seminyak Beach,2
+Bukit Campuhan,Padang Padang Beach,1
+Bukit Campuhan,Besakih Great Temple,1
+Bukit Campuhan,Tirta Gangga,4
+Bukit Campuhan,Bali Zoo,1
+Bukit Campuhan,Nusa Dua Beach,4
+Bukit Campuhan,Sanur,2
+Bukit Campuhan,Bajra Sandhi Monument,1
+Bukit Campuhan,Jimbaran Beach,1
+Bukit Campuhan,Penida Island,1
+Besakih Great Temple,Tirta Gangga,35
+Besakih Great Temple,Bajra Sandhi Monument,6
+Besakih Great Temple,Nusa Dua Beach,3
+Besakih Great Temple,Sanur,6
+Besakih Great Temple,Seminyak Beach,2
+Besakih Great Temple,Bali Zoo,9
+Besakih Great Temple,Tanah Lot,4
+Besakih Great Temple,Padang Padang Beach,4
+Besakih Great Temple,Crystal Bay Nusa Penida,10
+Besakih Great Temple,Penida Island,3
+Besakih Great Temple,Ubud Art Market,1
+Besakih Great Temple,Jimbaran Beach,2
+Besakih Great Temple,Mt Batur,2
+Besakih Great Temple,Kapten I Wayan Dipta Stadium,2
+Besakih Great Temple,Git Git Waterfall,1
+Tirta Gangga,Bali Zoo,19
+Tirta Gangga,Crystal Bay Nusa Penida,27
+Tirta Gangga,Padang Padang Beach,5
+Tirta Gangga,Nusa Dua Beach,17
+Tirta Gangga,Sacred Monkey Forest Sanctuary,2
+Tirta Gangga,Jimbaran Beach,5
+Tirta Gangga,Seminyak Beach,7
+Tirta Gangga,Sanur,7
+Tirta Gangga,Mt Batur,7
+Tirta Gangga,Kapten I Wayan Dipta Stadium,1
+Tirta Gangga,Penida Island,5
+Tirta Gangga,Bajra Sandhi Monument,6
+Tirta Gangga,Git Git Waterfall,1
+Tirta Gangga,Tanah Lot,3
+Bali Zoo,Nusa Dua Beach,15
+Bali Zoo,Crystal Bay Nusa Penida,10
+Bali Zoo,Penida Island,2
+Bali Zoo,Ubud Art Market,1
+Bali Zoo,Bajra Sandhi Monument,6
+Bali Zoo,Sanur,3
+Bali Zoo,Git Git Waterfall,1
+Bali Zoo,Tanah Lot,1
+Bali Zoo,Padang Padang Beach,1
+Bali Zoo,Kapten I Wayan Dipta Stadium,1
+Bali Zoo,Seminyak Beach,1
+Padang Padang Beach,Seminyak Beach,3
+Padang Padang Beach,Tanah Lot,2
+Padang Padang Beach,Bajra Sandhi Monument,2
+Padang Padang Beach,Jimbaran Beach,8
+Padang Padang Beach,Crystal Bay Nusa Penida,3
+Padang Padang Beach,Nusa Dua Beach,4
+Padang Padang Beach,Kapten I Wayan Dipta Stadium,1
+Padang Padang Beach,Mt Batur,1
+Padang Padang Beach,Sanur,5
+Padang Padang Beach,Penida Island,1
+Seminyak Beach,Tanah Lot,4
+Seminyak Beach,Jimbaran Beach,11
+Seminyak Beach,Bajra Sandhi Monument,3
+Seminyak Beach,Nusa Dua Beach,7
+Seminyak Beach,Penida Island,4
+Seminyak Beach,Mt Batur,6
+Seminyak Beach,Crystal Bay Nusa Penida,4
+Seminyak Beach,Git Git Waterfall,1
+Seminyak Beach,Sanur,3
+Tanah Lot,Crystal Bay Nusa Penida,2
+Tanah Lot,Mt Batur,3
+Tanah Lot,Sacred Monkey Forest Sanctuary,1
+Tanah Lot,Jimbaran Beach,1
+Tanah Lot,Penida Island,1
+Crystal Bay Nusa Penida,Nusa Dua Beach,15
+Crystal Bay Nusa Penida,Sanur,8
+Crystal Bay Nusa Penida,Kapten I Wayan Dipta Stadium,1
+Crystal Bay Nusa Penida,Jimbaran Beach,4
+Crystal Bay Nusa Penida,Mt Batur,3
+Crystal Bay Nusa Penida,Penida Island,13
+Crystal Bay Nusa Penida,Bajra Sandhi Monument,3
+Crystal Bay Nusa Penida,Sacred Monkey Forest Sanctuary,3
+Crystal Bay Nusa Penida,Git Git Waterfall,2
+Nusa Dua Beach,Penida Island,3
+Nusa Dua Beach,Jimbaran Beach,9
+Nusa Dua Beach,Bajra Sandhi Monument,6
+Nusa Dua Beach,Sanur,8
+Nusa Dua Beach,Mt Batur,3
+Nusa Dua Beach,Kapten I Wayan Dipta Stadium,1
+Nusa Dua Beach,Git Git Waterfall,2
+Sanur,Mt Batur,7
+Sanur,Jimbaran Beach,9
+Sanur,Penida Island,4
+Sanur,Kapten I Wayan Dipta Stadium,1
+Sanur,Bajra Sandhi Monument,5
+Sanur,Ubud Art Market,1
+Sanur,Git Git Waterfall,1
+Bajra Sandhi Monument,Mt Batur,2
+Bajra Sandhi Monument,Jimbaran Beach,1
+Bajra Sandhi Monument,Git Git Waterfall,1
+Bajra Sandhi Monument,Penida Island,1
+Jimbaran Beach,Mt Batur,5
+Jimbaran Beach,Penida Island,3
+Penida Island,Mt Batur,3
+Penida Island,Ubud Art Market,1
+Penida Island,Git Git Waterfall,1
+Sacred Monkey Forest Sanctuary,Mt Batur,1
+Mt Batur,Kapten I Wayan Dipta Stadium,1
+Mt Batur,Git Git Waterfall,1
+Mt Batur,Ubud Art Market,1

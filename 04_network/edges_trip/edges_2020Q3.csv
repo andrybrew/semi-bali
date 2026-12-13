@@ -1,0 +1,56 @@
+Source,Target,weight
+Balangan Beach,Padang Padang Beach,3
+Balangan Beach,Jimbaran Beach,2
+Balangan Beach,Kuta Beach,3
+Balangan Beach,Seminyak Beach,2
+Balangan Beach,Sanur,3
+Balangan Beach,Tirta Gangga,1
+Padang Padang Beach,Mt Batur,1
+Padang Padang Beach,Tirta Gangga,2
+Padang Padang Beach,Kuta Beach,4
+Padang Padang Beach,Seminyak Beach,1
+Padang Padang Beach,Jimbaran Beach,1
+Padang Padang Beach,Blue Lagoon Beach,1
+Crystal Bay Nusa Penida,Mt Batur,3
+Crystal Bay Nusa Penida,Seminyak Beach,2
+Crystal Bay Nusa Penida,Tirta Gangga,2
+Crystal Bay Nusa Penida,Penida Island,3
+Crystal Bay Nusa Penida,Blue Lagoon Beach,2
+Crystal Bay Nusa Penida,Bali Zoo,1
+Crystal Bay Nusa Penida,Kuta Beach,1
+Mt Batur,Seminyak Beach,3
+Mt Batur,Kuta Beach,2
+Mt Batur,Tanah Lot,1
+Mt Batur,Bajra Sandhi Monument,1
+Mt Batur,Tirta Gangga,3
+Seminyak Beach,Kuta Beach,6
+Seminyak Beach,Bajra Sandhi Monument,2
+Seminyak Beach,Tirta Gangga,1
+Seminyak Beach,Bali Zoo,1
+Seminyak Beach,Jimbaran Beach,1
+Bajra Sandhi Monument,Kuta Beach,5
+Bajra Sandhi Monument,Blue Lagoon Beach,1
+Bajra Sandhi Monument,Jimbaran Beach,1
+Bajra Sandhi Monument,Sanur,3
+Kuta Beach,Sanur,11
+Kuta Beach,Taman Ayun Temple,1
+Kuta Beach,Jimbaran Beach,5
+Kuta Beach,Besakih Great Temple,2
+Kuta Beach,Tirta Gangga,6
+Kuta Beach,Blue Lagoon Beach,2
+Kuta Beach,Bali Zoo,1
+Kuta Beach,Nusa Dua Beach,2
+Kuta Beach,Bukit Campuhan,1
+Tirta Gangga,Blue Lagoon Beach,3
+Tirta Gangga,Besakih Great Temple,2
+Penida Island,Sanur,1
+Blue Lagoon Beach,Besakih Great Temple,1
+Sanur,Bali Zoo,1
+Sanur,Nusa Dua Beach,2
+Sanur,Jimbaran Beach,2
+Sanur,Besakih Great Temple,1
+Sanur,Taman Ayun Temple,1
+Bali Zoo,Jimbaran Beach,2
+Bali Zoo,Taman Ayun Temple,1
+Besakih Great Temple,Ubud Art Market,1
+Nusa Dua Beach,Jimbaran Beach,1
