@@ -1,0 +1,62 @@
+Source,Target,weight
+Jimbaran Beach,Kuta Beach,2
+Jimbaran Beach,Nusa Dua Beach,1
+Jimbaran Beach,Sanur,3
+Jimbaran Beach,Bajra Sandhi Monument,1
+Jimbaran Beach,Besakih Great Temple,1
+Jimbaran Beach,Mt Batur,1
+Jimbaran Beach,Seminyak Beach,1
+Jimbaran Beach,Taman Ayun Temple,1
+Jimbaran Beach,Tirta Gangga,1
+Jimbaran Beach,Angel's Billabong,1
+Jimbaran Beach,Crystal Bay Nusa Penida,1
+Jimbaran Beach,Balangan Beach,1
+Jimbaran Beach,Padang Padang Beach,1
+Kuta Beach,Nusa Dua Beach,3
+Kuta Beach,Sanur,6
+Kuta Beach,Mt Batur,2
+Kuta Beach,Tirta Gangga,2
+Kuta Beach,Seminyak Beach,2
+Kuta Beach,Ubud Art Market,1
+Kuta Beach,Besakih Great Temple,1
+Kuta Beach,Balangan Beach,1
+Kuta Beach,Blue Lagoon Beach,1
+Nusa Dua Beach,Besakih Great Temple,1
+Nusa Dua Beach,Balangan Beach,1
+Nusa Dua Beach,Blue Lagoon Beach,1
+Nusa Dua Beach,Mt Batur,1
+Nusa Dua Beach,Tirta Gangga,1
+Mt Batur,Penida Island,1
+Mt Batur,Tirta Gangga,3
+Mt Batur,Seminyak Beach,2
+Mt Batur,Taman Ayun Temple,2
+Mt Batur,Bajra Sandhi Monument,1
+Mt Batur,Besakih Great Temple,1
+Mt Batur,Balangan Beach,1
+Mt Batur,Blue Lagoon Beach,1
+Penida Island,Tirta Gangga,1
+Tirta Gangga,Besakih Great Temple,4
+Tirta Gangga,Blue Lagoon Beach,2
+Tirta Gangga,Angel's Billabong,1
+Tirta Gangga,Taman Ayun Temple,2
+Tirta Gangga,Bajra Sandhi Monument,1
+Tirta Gangga,Seminyak Beach,1
+Tirta Gangga,Balangan Beach,1
+Besakih Great Temple,Bajra Sandhi Monument,1
+Besakih Great Temple,Seminyak Beach,1
+Besakih Great Temple,Taman Ayun Temple,2
+Besakih Great Temple,Balangan Beach,1
+Besakih Great Temple,Padang Padang Beach,1
+Balangan Beach,Padang Padang Beach,2
+Balangan Beach,Bukit Campuhan,1
+Balangan Beach,Taman Ayun Temple,1
+Balangan Beach,Blue Lagoon Beach,1
+Padang Padang Beach,Taman Ayun Temple,1
+Sanur,Bajra Sandhi Monument,1
+Sanur,Seminyak Beach,1
+Sanur,Angel's Billabong,1
+Bajra Sandhi Monument,Seminyak Beach,1
+Bajra Sandhi Monument,Taman Ayun Temple,1
+Seminyak Beach,Taman Ayun Temple,2
+Taman Ayun Temple,Bukit Campuhan,1
+Angel's Billabong,Crystal Bay Nusa Penida,1

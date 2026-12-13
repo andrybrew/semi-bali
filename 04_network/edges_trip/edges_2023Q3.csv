@@ -1,0 +1,282 @@
+Source,Target,weight
+Tirta Gangga,Ulun Danu Beratan Temple,183
+Tirta Gangga,Bali Zoo,20
+Tirta Gangga,Sacred Monkey Forest Sanctuary,160
+Tirta Gangga,Angel's Billabong,40
+Tirta Gangga,Padang Padang Beach,10
+Tirta Gangga,Penida Island,9
+Tirta Gangga,Penglipuran Village,34
+Tirta Gangga,Taman Ayun Temple,42
+Tirta Gangga,Kuta Beach,9
+Tirta Gangga,Nusa Dua Beach,5
+Tirta Gangga,Tanah Lot,21
+Tirta Gangga,Mt Batur,11
+Tirta Gangga,Besakih Great Temple,57
+Tirta Gangga,Ubud Art Market,19
+Tirta Gangga,Crystal Bay Nusa Penida,9
+Tirta Gangga,Bajra Sandhi Monument,7
+Tirta Gangga,Blue Lagoon Beach,12
+Tirta Gangga,Uluwatu Temple,4
+Tirta Gangga,Seminyak Beach,4
+Tirta Gangga,Git Git Waterfall,3
+Tirta Gangga,Sanur,6
+Tirta Gangga,Ceking Rice Terrace,3
+Tirta Gangga,Garuda Wisnu Kencana Cultural Park,3
+Tirta Gangga,Bukit Campuhan,2
+Tirta Gangga,Jimbaran Beach,1
+Ulun Danu Beratan Temple,Sacred Monkey Forest Sanctuary,244
+Ulun Danu Beratan Temple,Angel's Billabong,63
+Ulun Danu Beratan Temple,Taman Ayun Temple,104
+Ulun Danu Beratan Temple,Ubud Art Market,22
+Ulun Danu Beratan Temple,Tanah Lot,59
+Ulun Danu Beratan Temple,Bali Zoo,45
+Ulun Danu Beratan Temple,Besakih Great Temple,62
+Ulun Danu Beratan Temple,Jimbaran Beach,13
+Ulun Danu Beratan Temple,Uluwatu Temple,6
+Ulun Danu Beratan Temple,Penida Island,7
+Ulun Danu Beratan Temple,Penglipuran Village,120
+Ulun Danu Beratan Temple,Bajra Sandhi Monument,16
+Ulun Danu Beratan Temple,Seminyak Beach,9
+Ulun Danu Beratan Temple,Nusa Dua Beach,5
+Ulun Danu Beratan Temple,Git Git Waterfall,22
+Ulun Danu Beratan Temple,Mt Batur,17
+Ulun Danu Beratan Temple,Ceking Rice Terrace,3
+Ulun Danu Beratan Temple,Sanur,9
+Ulun Danu Beratan Temple,Blue Lagoon Beach,12
+Ulun Danu Beratan Temple,Kuta Beach,32
+Ulun Danu Beratan Temple,Bukit Campuhan,4
+Ulun Danu Beratan Temple,Crystal Bay Nusa Penida,18
+Ulun Danu Beratan Temple,Balangan Beach,6
+Ulun Danu Beratan Temple,Padang Padang Beach,14
+Ulun Danu Beratan Temple,Garuda Wisnu Kencana Cultural Park,3
+Ulun Danu Beratan Temple,Kapten I Wayan Dipta Stadium,1
+Sacred Monkey Forest Sanctuary,Bali Zoo,84
+Sacred Monkey Forest Sanctuary,Angel's Billabong,59
+Sacred Monkey Forest Sanctuary,Bajra Sandhi Monument,11
+Sacred Monkey Forest Sanctuary,Taman Ayun Temple,54
+Sacred Monkey Forest Sanctuary,Besakih Great Temple,45
+Sacred Monkey Forest Sanctuary,Mt Batur,21
+Sacred Monkey Forest Sanctuary,Sanur,14
+Sacred Monkey Forest Sanctuary,Penida Island,9
+Sacred Monkey Forest Sanctuary,Penglipuran Village,43
+Sacred Monkey Forest Sanctuary,Seminyak Beach,19
+Sacred Monkey Forest Sanctuary,Kuta Beach,28
+Sacred Monkey Forest Sanctuary,Nusa Dua Beach,7
+Sacred Monkey Forest Sanctuary,Tanah Lot,36
+Sacred Monkey Forest Sanctuary,Ubud Art Market,50
+Sacred Monkey Forest Sanctuary,Jimbaran Beach,13
+Sacred Monkey Forest Sanctuary,Crystal Bay Nusa Penida,26
+Sacred Monkey Forest Sanctuary,Ceking Rice Terrace,5
+Sacred Monkey Forest Sanctuary,Garuda Wisnu Kencana Cultural Park,1
+Sacred Monkey Forest Sanctuary,Uluwatu Temple,13
+Sacred Monkey Forest Sanctuary,Padang Padang Beach,13
+Sacred Monkey Forest Sanctuary,Blue Lagoon Beach,9
+Sacred Monkey Forest Sanctuary,Bukit Campuhan,5
+Sacred Monkey Forest Sanctuary,Git Git Waterfall,8
+Sacred Monkey Forest Sanctuary,Balangan Beach,5
+Kuta Beach,Sanur,17
+Kuta Beach,Padang Padang Beach,59
+Kuta Beach,Besakih Great Temple,3
+Kuta Beach,Penglipuran Village,12
+Kuta Beach,Angel's Billabong,8
+Kuta Beach,Jimbaran Beach,19
+Kuta Beach,Garuda Wisnu Kencana Cultural Park,1
+Kuta Beach,Seminyak Beach,20
+Kuta Beach,Uluwatu Temple,2
+Kuta Beach,Blue Lagoon Beach,2
+Kuta Beach,Balangan Beach,9
+Kuta Beach,Crystal Bay Nusa Penida,7
+Kuta Beach,Mt Batur,8
+Kuta Beach,Taman Ayun Temple,5
+Kuta Beach,Ubud Art Market,6
+Kuta Beach,Bali Zoo,7
+Kuta Beach,Nusa Dua Beach,2
+Kuta Beach,Bukit Campuhan,1
+Kuta Beach,Tanah Lot,10
+Kuta Beach,Bajra Sandhi Monument,4
+Kuta Beach,Ceking Rice Terrace,1
+Kuta Beach,Penida Island,4
+Sanur,Crystal Bay Nusa Penida,40
+Sanur,Ceking Rice Terrace,2
+Sanur,Padang Padang Beach,8
+Sanur,Balangan Beach,2
+Sanur,Mt Batur,8
+Sanur,Penglipuran Village,2
+Sanur,Nusa Dua Beach,3
+Sanur,Taman Ayun Temple,2
+Sanur,Bajra Sandhi Monument,1
+Sanur,Angel's Billabong,2
+Sanur,Ubud Art Market,1
+Sanur,Besakih Great Temple,3
+Sanur,Jimbaran Beach,4
+Sanur,Seminyak Beach,4
+Sanur,Tanah Lot,1
+Sanur,Penida Island,2
+Besakih Great Temple,Mt Batur,5
+Besakih Great Temple,Angel's Billabong,14
+Besakih Great Temple,Bali Zoo,8
+Besakih Great Temple,Jimbaran Beach,2
+Besakih Great Temple,Uluwatu Temple,5
+Besakih Great Temple,Taman Ayun Temple,16
+Besakih Great Temple,Tanah Lot,14
+Besakih Great Temple,Penglipuran Village,27
+Besakih Great Temple,Padang Padang Beach,5
+Besakih Great Temple,Crystal Bay Nusa Penida,5
+Besakih Great Temple,Ubud Art Market,3
+Besakih Great Temple,Garuda Wisnu Kencana Cultural Park,2
+Besakih Great Temple,Git Git Waterfall,2
+Besakih Great Temple,Seminyak Beach,2
+Besakih Great Temple,Balangan Beach,1
+Besakih Great Temple,Nusa Dua Beach,1
+Besakih Great Temple,Penida Island,2
+Besakih Great Temple,Ceking Rice Terrace,1
+Besakih Great Temple,Blue Lagoon Beach,2
+Besakih Great Temple,Bajra Sandhi Monument,1
+Mt Batur,Tanah Lot,6
+Mt Batur,Crystal Bay Nusa Penida,7
+Mt Batur,Bajra Sandhi Monument,1
+Mt Batur,Ubud Art Market,6
+Mt Batur,Nusa Dua Beach,2
+Mt Batur,Penglipuran Village,6
+Mt Batur,Padang Padang Beach,7
+Mt Batur,Seminyak Beach,4
+Mt Batur,Uluwatu Temple,2
+Mt Batur,Ceking Rice Terrace,1
+Mt Batur,Taman Ayun Temple,4
+Mt Batur,Jimbaran Beach,4
+Mt Batur,Angel's Billabong,4
+Mt Batur,Bali Zoo,2
+Mt Batur,Balangan Beach,3
+Mt Batur,Penida Island,2
+Mt Batur,Blue Lagoon Beach,1
+Mt Batur,Kapten I Wayan Dipta Stadium,1
+Bali Zoo,Angel's Billabong,8
+Bali Zoo,Jimbaran Beach,3
+Bali Zoo,Uluwatu Temple,3
+Bali Zoo,Penglipuran Village,11
+Bali Zoo,Taman Ayun Temple,8
+Bali Zoo,Bajra Sandhi Monument,4
+Bali Zoo,Blue Lagoon Beach,8
+Bali Zoo,Tanah Lot,7
+Bali Zoo,Crystal Bay Nusa Penida,3
+Bali Zoo,Penida Island,1
+Bali Zoo,Ubud Art Market,6
+Bali Zoo,Seminyak Beach,3
+Bali Zoo,Garuda Wisnu Kencana Cultural Park,1
+Angel's Billabong,Bajra Sandhi Monument,1
+Angel's Billabong,Taman Ayun Temple,14
+Angel's Billabong,Jimbaran Beach,3
+Angel's Billabong,Uluwatu Temple,3
+Angel's Billabong,Ceking Rice Terrace,2
+Angel's Billabong,Padang Padang Beach,5
+Angel's Billabong,Seminyak Beach,3
+Angel's Billabong,Tanah Lot,11
+Angel's Billabong,Penglipuran Village,16
+Angel's Billabong,Crystal Bay Nusa Penida,20
+Angel's Billabong,Ubud Art Market,9
+Angel's Billabong,Penida Island,6
+Angel's Billabong,Nusa Dua Beach,1
+Angel's Billabong,Blue Lagoon Beach,1
+Angel's Billabong,Garuda Wisnu Kencana Cultural Park,1
+Angel's Billabong,Balangan Beach,1
+Balangan Beach,Taman Ayun Temple,2
+Balangan Beach,Garuda Wisnu Kencana Cultural Park,1
+Balangan Beach,Padang Padang Beach,6
+Balangan Beach,Jimbaran Beach,4
+Balangan Beach,Bajra Sandhi Monument,1
+Balangan Beach,Seminyak Beach,2
+Balangan Beach,Ubud Art Market,1
+Balangan Beach,Nusa Dua Beach,2
+Balangan Beach,Uluwatu Temple,1
+Balangan Beach,Crystal Bay Nusa Penida,1
+Balangan Beach,Penida Island,1
+Balangan Beach,Blue Lagoon Beach,1
+Taman Ayun Temple,Bajra Sandhi Monument,4
+Taman Ayun Temple,Penglipuran Village,6
+Taman Ayun Temple,Tanah Lot,24
+Taman Ayun Temple,Nusa Dua Beach,3
+Taman Ayun Temple,Penida Island,2
+Taman Ayun Temple,Blue Lagoon Beach,4
+Taman Ayun Temple,Ubud Art Market,6
+Taman Ayun Temple,Ceking Rice Terrace,3
+Taman Ayun Temple,Padang Padang Beach,5
+Taman Ayun Temple,Crystal Bay Nusa Penida,6
+Taman Ayun Temple,Jimbaran Beach,3
+Taman Ayun Temple,Uluwatu Temple,2
+Taman Ayun Temple,Git Git Waterfall,3
+Taman Ayun Temple,Seminyak Beach,4
+Padang Padang Beach,Ubud Art Market,1
+Padang Padang Beach,Ceking Rice Terrace,2
+Padang Padang Beach,Seminyak Beach,3
+Padang Padang Beach,Tanah Lot,4
+Padang Padang Beach,Uluwatu Temple,5
+Padang Padang Beach,Penglipuran Village,3
+Padang Padang Beach,Nusa Dua Beach,15
+Padang Padang Beach,Bajra Sandhi Monument,1
+Padang Padang Beach,Bukit Campuhan,1
+Padang Padang Beach,Jimbaran Beach,2
+Padang Padang Beach,Git Git Waterfall,1
+Padang Padang Beach,Crystal Bay Nusa Penida,2
+Padang Padang Beach,Penida Island,3
+Padang Padang Beach,Blue Lagoon Beach,1
+Bajra Sandhi Monument,Tanah Lot,5
+Bajra Sandhi Monument,Ceking Rice Terrace,1
+Bajra Sandhi Monument,Penglipuran Village,7
+Bajra Sandhi Monument,Ubud Art Market,1
+Bajra Sandhi Monument,Jimbaran Beach,1
+Ubud Art Market,Bukit Campuhan,1
+Ubud Art Market,Seminyak Beach,7
+Ubud Art Market,Jimbaran Beach,4
+Ubud Art Market,Nusa Dua Beach,2
+Ubud Art Market,Penglipuran Village,7
+Ubud Art Market,Crystal Bay Nusa Penida,5
+Ubud Art Market,Tanah Lot,4
+Ubud Art Market,Penida Island,1
+Ubud Art Market,Blue Lagoon Beach,2
+Ubud Art Market,Ceking Rice Terrace,1
+Penglipuran Village,Jimbaran Beach,7
+Penglipuran Village,Tanah Lot,14
+Penglipuran Village,Crystal Bay Nusa Penida,3
+Penglipuran Village,Blue Lagoon Beach,2
+Penglipuran Village,Seminyak Beach,1
+Penglipuran Village,Git Git Waterfall,1
+Penglipuran Village,Garuda Wisnu Kencana Cultural Park,2
+Penglipuran Village,Uluwatu Temple,4
+Penglipuran Village,Penida Island,1
+Penglipuran Village,Nusa Dua Beach,1
+Bukit Campuhan,Blue Lagoon Beach,2
+Bukit Campuhan,Tanah Lot,1
+Bukit Campuhan,Garuda Wisnu Kencana Cultural Park,1
+Bukit Campuhan,Uluwatu Temple,1
+Tanah Lot,Ceking Rice Terrace,1
+Tanah Lot,Seminyak Beach,3
+Tanah Lot,Garuda Wisnu Kencana Cultural Park,1
+Tanah Lot,Uluwatu Temple,8
+Tanah Lot,Penida Island,1
+Tanah Lot,Jimbaran Beach,2
+Tanah Lot,Crystal Bay Nusa Penida,4
+Tanah Lot,Git Git Waterfall,2
+Tanah Lot,Nusa Dua Beach,1
+Jimbaran Beach,Uluwatu Temple,2
+Jimbaran Beach,Nusa Dua Beach,5
+Jimbaran Beach,Seminyak Beach,5
+Jimbaran Beach,Ceking Rice Terrace,1
+Jimbaran Beach,Penida Island,3
+Jimbaran Beach,Crystal Bay Nusa Penida,2
+Jimbaran Beach,Blue Lagoon Beach,1
+Uluwatu Temple,Garuda Wisnu Kencana Cultural Park,3
+Uluwatu Temple,Tirta Empul Temple,1
+Uluwatu Temple,Ceking Rice Terrace,1
+Uluwatu Temple,Seminyak Beach,1
+Uluwatu Temple,Git Git Waterfall,1
+Penida Island,Crystal Bay Nusa Penida,4
+Penida Island,Ceking Rice Terrace,1
+Penida Island,Nusa Dua Beach,1
+Penida Island,Seminyak Beach,3
+Penida Island,Blue Lagoon Beach,1
+Ceking Rice Terrace,Seminyak Beach,1
+Seminyak Beach,Nusa Dua Beach,3
+Seminyak Beach,Crystal Bay Nusa Penida,2
+Crystal Bay Nusa Penida,Nusa Dua Beach,1
+Crystal Bay Nusa Penida,Blue Lagoon Beach,1
+Nusa Dua Beach,Blue Lagoon Beach,2
